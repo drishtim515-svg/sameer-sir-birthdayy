@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sameer Sir.exe</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@500;700;900&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #050912;
+  color: #eafaff;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.glow {
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  background: #007bff;
+  filter: blur(150px);
+  opacity: .13;
+  top: 20%;
+  left: 30%;
+  pointer-events: none;
+}
+
+main {
+  width: min(750px, 92%);
+  margin: auto;
+  padding: 55px 0;
+}
+
+header { text-align: center; }
+
+.small {
+  color: #00e5ff;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+h1 {
+  font-family: Orbitron, sans-serif;
+  font-size: clamp(36px, 8vw, 65px);
+  text-shadow: 0 0 15px #00cfff;
+  margin: 30px 0 12px;
+}
+
+.neon { color: #00e5ff; }
+
+.panel {
+  background: #0b1524;
+  border: 1px solid #16445c;
+  border-radius: 14px;
+  padding: 25px;
+  margin-top: 25px;
+  box-shadow: 0 0 25px #00cfff0d;
+}
+
+h2 {
+  color: #00e5ff;
+  font-family: Orbitron, sans-serif;
+  font-size: 17px;
+}
+
+p { line-height: 1.8; }
+
+button {
+  background: #00d9ff;
+  color: #00101a;
+  border: 0;
+  padding: 14px 22px;
+  font-family: Orbitron, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+button:hover {
+  box-shadow: 0 0 25px #00d9ff;
+  transform: translateY(-3px);
+}
+
+.terminal {
+  background: #02060c;
+  border: 1px solid #17465a;
+  border-radius: 10px;
+  padding: 20px;
+  color: #66ffad;
+  line-height: 2;
+}
+
+.muted { color: #8197a9; }
+
+.hidden { display: none; }
+
+.cake {
+  font-size: 85px;
+  animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+  to { transform: translateY(-12px); }
+}
+
+#gift {
+  text-align: center;
+  padding: 15px 0;
+  animation: appear .8s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#confetti {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.piece {
+  position: absolute;
+  top: -30px;
+  animation: fall 4s linear forwards;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(720deg); }
+}
+
+.last {
+  text-align: center;
+  border-color: #ff426d;
+  box-shadow: 0 0 25px #ff426d18;
+}
+
+.last h2 {
+  color: #ff426d;
+  font-size: clamp(18px, 4vw, 25px);
+}
+
+footer {
+  text-align: center;
+  color: #597080;
+  font-size: 11px;
+  margin-top: 45px;
+  line-height: 2;
+}
+</style>
+</head>
+
+<body>
+
+<div class="glow"></div>
+<div id="confetti"></div>
+
+<main>
+
+<header>
+  <p class="small">[ PRIVATE BIRTHDAY PROTOCOL ]</p>
+  <h1>SAMEER<br><span class="neon">SIR.EXE</span></h1>
+  <p class="muted">A special system notification has arrived.</p>
+</header>
+
+<section class="panel">
+  <h2>⚠ SYSTEM ALERT</h2>
+
+  <div class="terminal" id="terminal">
+    <div>> Initializing birthday protocol...</div>
+    <div>> Scanning teacher database...</div>
+    <div>> Teacher detected: SAMEER SIR</div>
+    <div>> Status: LEGENDARY</div>
+    <div>> Birthday mode: READY</div>
+  </div>
+
+  <button onclick="startSystem()">
+    RUN BIRTHDAY PROTOCOL
+  </button>
+</section>
+
+<section class="panel">
+  <h2>📊 TEACHER PERFORMANCE REPORT</h2>
+
+  <p>Teaching skills: <span class="neon">100%</span></p>
+  <p>Patience level: <span class="neon">UNLIMITED?</span></p>
+  <p>Student doubts: <span class="neon">INFINITE</span></p>
+  <p>Student homework: <span class="neon">404 NOT FOUND</span></p>
+  <p>Students understanding loops: <span class="neon">RETRYING...</span></p>
+</section>
+
+<section class="panel">
+  <h2>🎁 YOUR SPECIAL GIFT</h2>
+
+  <p>Sir, a very important file has been prepared for you.</p>
+
+  <button onclick="openGift()">OPEN SECRET FILE</button>
+
+  <div id="gift" class="hidden">
+    <div class="cake">🎂</div>
+
+    <h2>HAPPY BIRTHDAY, SIR!</h2>
+
+    <p>
+      Wishing you a wonderful birthday!
+      Thank you for teaching us, answering our doubts
+      and making computer science interesting.
+    </p>
+
+    <p>
+      May your life have zero bugs, unlimited happiness
+      and absolutely no syntax errors! 💙
+    </p>
+
+    <h2>STAY LEGENDARY! 🚀</h2>
+  </div>
+</section>
+
+<section class="panel last">
+  <h2>💙 ONE LAST THING...</h2>
+
+  <p>
+    Thank you for being an amazing teacher, Sir.
+    Wishing you endless happiness and success!
+  </p>
+
+  <h2>BUT I STILL HATE COMPUTER. 💀</h2>
+
+  <p class="muted">Respectfully, of course. 😂</p>
+</section>
+
+<footer>
+  BUILT WITH HTML • CSS • JAVASCRIPT<br>
+  NO BUGS WERE INTENTIONALLY HARMED.<br>
+  END OF TRANSMISSION.
+</footer>
+
+</main>
+
+<script>
+
+function startSystem() {
+  document.getElementById("terminal").innerHTML = `
+    <div>> Birthday protocol activated.</div>
+    <div>> Checking teacher's legendary status...</div>
+    <div>> Legendary status: CONFIRMED.</div>
+    <div>> Age update: SUCCESSFUL.</div>
+    <div>> Student survival: UNKNOWN.</div>
+    <div style="color:#00e5ff">> HAPPY BIRTHDAY, SIR! 🎉</div>
+  `;
+
+  celebrate();
+}
+
+function openGift() {
+  document.getElementById("gift").classList.remove("hidden");
+
+  celebrate();
+
+  document.getElementById("gift").scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+}
+
+function celebrate() {
+  const container = document.getElementById("confetti");
+
+  for(let i = 0; i < 70; i++) {
+    const piece = document.createElement("span");
+
+    piece.className = "piece";
+    piece.innerText = ["🎉","✨","🎊","💙","⭐"][
+      Math.floor(Math.random()*5)
+    ];
+
+    piece.style.left = Math.random()*100 + "vw";
+    piece.style.animationDelay = Math.random()*2 + "s";
+    piece.style.fontSize = (15 + Math.random()*20) + "px";
+
+    container.appendChild(piece);
+
+    setTimeout(() => piece.remove(), 5000);
+  }
+}
+
+</script>
+
+</body>
+</html>
